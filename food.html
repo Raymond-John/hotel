@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dining | MACDONS HOTEL</title>
+  <meta name="description" content="Experience fine dining at Macdons Hotel. Breakfast, lunch, and dinner crafted by award-winning chefs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="logo-text">MACDONS</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-text">MACDONS</span>
+        <span class="logo-sub">HOTEL</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="food.html" class="active">Dining</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Food Section -->
+  <section class="food-section">
+    <div class="container">
+      <div class="section-intro reveal" style="text-align: center; margin-bottom: 48px;">
+        <span class="eyebrow">CULINARY EXPERIENCE</span>
+        <h1 class="section-heading" style="font-size: clamp(2rem, 5vw, 3rem);">Our Menu</h1>
+        <p class="section-subtitle" style="margin: 16px auto 0;">Savor exquisite dishes crafted with passion and the finest ingredients.</p>
+      </div>
+
+      <!-- Breakfast -->
+      <div class="food-category reveal">
+        <h2>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+          Breakfast
+        </h2>
+        <div class="food-grid">
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-1.jpg" alt="Eggs Benedict">
+            </div>
+            <div class="food-card-content">
+              <h4>Eggs Benedict</h4>
+              <p>Poached eggs on toasted English muffins with hollandaise sauce and smoked salmon.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$18</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 1, name: 'Eggs Benedict', price: 18, image: 'images/room-1.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-2.jpg" alt="Belgian Waffles">
+            </div>
+            <div class="food-card-content">
+              <h4>Belgian Waffles</h4>
+              <p>Fluffy waffles topped with fresh berries, whipped cream, and maple syrup.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$14</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 2, name: 'Belgian Waffles', price: 14, image: 'images/room-2.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-3.jpg" alt="Avocado Toast">
+            </div>
+            <div class="food-card-content">
+              <h4>Avocado Toast</h4>
+              <p>Sourdough toast with smashed avocado, poached eggs, and chili flakes.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$12</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 3, name: 'Avocado Toast', price: 12, image: 'images/room-3.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lunch -->
+      <div class="food-category reveal">
+        <h2>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Lunch
+        </h2>
+        <div class="food-grid">
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-4.jpg" alt="Grilled Salmon">
+            </div>
+            <div class="food-card-content">
+              <h4>Grilled Salmon</h4>
+              <p>Atlantic salmon with lemon butter sauce, seasonal vegetables, and wild rice.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$28</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 4, name: 'Grilled Salmon', price: 28, image: 'images/room-4.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-5.jpg" alt="Truffle Pasta">
+            </div>
+            <div class="food-card-content">
+              <h4>Truffle Pasta</h4>
+              <p>Handmade fettuccine with black truffle cream sauce and parmesan shavings.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$24</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 5, name: 'Truffle Pasta', price: 24, image: 'images/room-5.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-6.jpg" alt="Caesar Salad">
+            </div>
+            <div class="food-card-content">
+              <h4>Caesar Salad</h4>
+              <p>Crisp romaine lettuce with grilled chicken, croutons, and classic Caesar dressing.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$16</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 6, name: 'Caesar Salad', price: 16, image: 'images/room-6.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dinner -->
+      <div class="food-category reveal">
+        <h2>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0m-2.03.83a18 18 0 0 1-2.76-1.26m19.38 3.36c-3.84-1.1-7.79-.92-11.6.54m14.55 2.37c-4.04-1.15-7.82-.88-11.37.81"/></svg>
+          Dinner
+        </h2>
+        <div class="food-grid">
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-7.jpg" alt="Filet Mignon">
+            </div>
+            <div class="food-card-content">
+              <h4>Filet Mignon</h4>
+              <p>Premium beef tenderloin with red wine reduction, mashed potatoes, and asparagus.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$48</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 7, name: 'Filet Mignon', price: 48, image: 'images/room-7.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-1.jpg" alt="Lobster Thermidor">
+            </div>
+            <div class="food-card-content">
+              <h4>Lobster Thermidor</h4>
+              <p>Whole lobster with creamy mustard-cognac sauce, gratineed to perfection.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$56</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 8, name: 'Lobster Thermidor', price: 56, image: 'images/room-1.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="food-card reveal">
+            <div class="food-card-image">
+              <img src="images/room-2.jpg" alt="Rack of Lamb">
+            </div>
+            <div class="food-card-content">
+              <h4>Rack of Lamb</h4>
+              <p>Herb-crusted lamb with mint chimichurri, roasted vegetables, and couscous.</p>
+              <div class="food-card-footer">
+                <span class="food-price">$42</span>
+                <button class="btn-add-cart" onclick="Cart.add({id: 9, name: 'Rack of Lamb', price: 42, image: 'images/room-2.jpg'})">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span>$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" onclick="checkout()">Place Order</button>
+    </div>
+  </div>
+
+  <!-- Floating Cart Button -->
+  <button class="cart-float">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    <span class="cart-float-count" style="display: none;">0</span>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-text">MACDONS</span>
+            <span class="logo-sub">HOTEL</span>
+          </div>
+          <p>Luxury redefined in every detail. Experience the perfect blend of elegance and comfort.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Hotel</h4>
+          <a href="index.html">Home</a>
+          <a href="rooms.html">Rooms</a>
+          <a href="food.html">Dining</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Information</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="admin-login.html">Admin</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <p>123 Luxury Avenue<br>New York, NY 10001</p>
+          <p>+1 (555) 123-4567</p>
+          <p>info@macdons.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Macdons Hotel. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Checkout function for food page
+    function checkout() {
+      const cartItems = Cart.items;
+      if (cartItems.length === 0) {
+        showToast('Your cart is empty', 'error');
+        return;
+      }
+
+      const order = {
+        id: Date.now(),
+        customerName: 'Guest',
+        items: cartItems,
+        total: Cart.getTotal(),
+        createdAt: new Date().toISOString()
+      };
+
+      const orders = Storage.get('macdons_orders', []);
+      orders.push(order);
+      Storage.set('macdons_orders', orders);
+
+      Cart.clear();
+      showToast('Order placed successfully!', 'success');
+
+      // Close cart sidebar
+      document.querySelector('.cart-sidebar')?.classList.remove('active');
+      document.querySelector('.cart-overlay')?.classList.remove('active');
+    }
+  </script>
+</body>
+</html>
